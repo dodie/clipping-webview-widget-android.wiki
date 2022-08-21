@@ -39,6 +39,6 @@ Could be extended with more commands in the future, e.g. load page, click button
 - https://play.google.com/store/apps/details?id=fahrbot.apps.metawidget
   - outdated
   - hard-to-use UI based mechanism for selection
-  - could not make it work
+  - I could not make it work
 - https://play.google.com/store/apps/details?id=com.urysoft.widgery
-  - Just to display a single page as a webview.
+  - Just to display a single page as a webview without clipping
