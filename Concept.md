@@ -1,11 +1,15 @@
 Android widget to display a webpage or part of a webpage.
 More keywords: clipping webview widget, crop webwidget, partial webpage.
 
+Goal: display the charts as a widgets found on this page:
+https://www.met.hu/idojaras/elorejelzes/valoszinusegi/
+
 Widget parameters:
 - URL: webpage to load
 - DOM Selector (optional): after page load, replace the body with the contents that match this selector. Hopefully this could be implemented with injecting a Javascript.
  
 Future ideas
+- Dynamic URL parameters: allow using expressions in the URL.
 - Parameter to specify refresh rate, allow disabling auto refresh.
 - Add a button to manually refresh.
 - Different refresh rate on wifi / mobile net.
