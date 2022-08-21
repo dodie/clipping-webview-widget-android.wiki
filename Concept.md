@@ -1,0 +1,24 @@
+Android widget to display a webpage or part of a webpage.
+More keywords: clipping webview widget, crop webwidget, partial webpage.
+
+Widget parameters:
+- URL: webpage to load
+- DOM Selector (optional): after page load, replace the body with the contents that match this selector
+ 
+Future ideas
+- Parameter to specify refresh rate, allow disabling auto refresh.
+- Add a button to manually refresh.
+- Different refresh rate on wifi / mobile net.
+- Support multiple matches for the DOM selector (e.g. "div.item" would yield all items not just the first one)
+- Support preserving empty parent nodes while replacing the body with the contents
+- Javascript parameter to be executed before and/or after the DOM based selection
+- CSS parameter to be applied
+- Login
+
+Potential alternatives:
+- https://play.google.com/store/apps/details?id=fahrbot.apps.metawidget
+  - outdated
+  - hard-to-use UI based mechanism for selection
+  - could not make it work
+- https://play.google.com/store/apps/details?id=com.urysoft.widgery
+  - Just to display a single page as a webview.
