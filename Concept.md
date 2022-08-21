@@ -1,29 +1,29 @@
 # Goal
-Android widget to display a webpage or part of a webpage.
-More keywords: clipping webview widget, crop webwidget, partial webpage.
+Android widget to display a webpage or part of a webpage. (Clipping webview widget, crop webwidget, partial webpage.)
 
-Display the charts as a widgets found on this page:
+E.g. display the charts as a widget found on this page:
 https://www.met.hu/idojaras/elorejelzes/valoszinusegi/
 
 # Idea 1
 
-Take an URL to load and a Dom Selector that can be used to replace the body with the contents that match this selector.
+Take an URL to load and a DOM Selector that can be used to select a region that can be used to replace the document body.
 Hopefully this could be implemented with injecting a script to the WebView.
 
 Related ideas:
 - Support multiple matches for the DOM selector (e.g. "div.item" would yield all items not just the first one)
 - Support preserving empty parent nodes while replacing the body with the contents
-- Javascript parameter to be executed before and/or after the DOM based selection
-- CSS parameter to be applied
+- JavaScript parameter to be executed before and/or after the DOM based selection
+- CSS parameter to be applied to further style the result
 
 # Idea 2
 
 Take a dynamic URL that allows some parameters.
-E.g.https://www.met.hu/img/dewb/dewb$YYYY$MM$DD_0000+$LOCATION.png
+E.g.https://www.met.hu/img/dewb/dewb$YYYY$MM$DD_0000+$LOCATION.png where YYYY/MM/DD would come from the current date.
 
 # Idea 3
 
-Take an URL and a set of commands to execute.
+Take a URL and a set of commands to execute.
+
 E.g. Load page, extract `src` of a given image that matches the selector, display image with the scraped src (without any WebView).
 Could be extended with more commands in the future, e.g. load page, click button, extract text, display text.
 
