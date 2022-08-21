@@ -3,7 +3,7 @@ More keywords: clipping webview widget, crop webwidget, partial webpage.
 
 Widget parameters:
 - URL: webpage to load
-- DOM Selector (optional): after page load, replace the body with the contents that match this selector
+- DOM Selector (optional): after page load, replace the body with the contents that match this selector. Hopefully this could be implemented with injecting a Javascript.
  
 Future ideas
 - Parameter to specify refresh rate, allow disabling auto refresh.
